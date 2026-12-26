@@ -25,3 +25,4 @@
 .p3 .ph{filter:grayscale(.7) brightness(.8);animation:psd 1s infinite alternate}.p4 .ph{animation:pbk .22s 4 alternate}.p5 .ph{animation:pwn .5s infinite alternate;box-shadow:0 0 0 2px #7a5518,0 0 26px 8px #ffd34d}.p6 .ph{animation:pbk .3s 4 alternate}@keyframes psd{to{transform:rotate(-7deg) translateY(4%)}}@keyframes pbk{to{transform:scale(1.1) translateY(-3%)}}@keyframes pwn{to{transform:translateY(-7%) rotate(8deg)}}
 .rn{position:relative}.rph{position:absolute;left:61%;top:-1%;width:38%;aspect-ratio:1;border-radius:50%;background:center/cover;border:3px solid #f3d487;box-shadow:0 0 0 1px #7a5518;animation:pbob .23s infinite alternate}@keyframes pbob{to{transform:translateY(5%)}}
 @media(prefers-reduced-motion:reduce){.mf,.dph i,.rph{animation:none!important}}
+.osel{width:26px!important;height:26px!important;margin-inline-end:10px;vertical-align:middle;accent-color:#e2b659}
