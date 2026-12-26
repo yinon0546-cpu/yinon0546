@@ -27,7 +27,9 @@ const RI={};function rimg(n){if(!RI[n]){RI[n]=new Image;RI[n].src=n}return RI[n]
 const ok=i=>i.complete&&i.naturalWidth;
 const RS={get sky(){return LOOK()?'premium/race-sky.webp':'scene/sky.webp'},trees:'scene/trees.webp',fence:'scene/fence.webp',track:'scene/track.webp',fore:'scene/fore.webp',hurdle:'scene/hurdle.webp',cone:'scene/cone.webp',ring:'scene/ring.webp',tunnel:'scene/tunnel.webp',bone:'scene/bone.webp'};
 const raceLoad=(...d)=>{Object.values(RS).forEach(rimg);d.forEach(x=>rimg(`runs/${BI[x.breed]??4}-${CI[x.coat]??2}.webp`))};
-function drawRaceDog(g,x,y,co,fr,w){const i=rimg(`runs/${BI[co.breed]??4}-${CI[co.coat]??2}.webp`);if(!ok(i))return;const h=w*.8;g.drawImage(i,fr*300,0,300,240,x-w*.52,y-h*.872,w,h)}
+function drawRaceDog(g,x,y,co,fr,w){const i=rimg(`runs/${BI[co.breed]??4}-${CI[co.coat]??2}.webp`);if(!ok(i))return;const h=w*.8;const X0=x-w*.52,Y0=y-h*.872;g.drawImage(i,fr*300,0,300,240,X0,Y0,w,h);
+  // הפנים מהתמונה של הלקוח, על הגוף הרץ
+  if(co.photo&&!co.cartoon){const p=rimg(co.photo);if(ok(p)){const r=w*.2,hx=X0+w*(fr===8?.84:.8),hy=Y0+h*(fr>8?.44:fr===8?.2:.24)+Math.sin(fr*1.6)*1.2;g.save();g.beginPath();g.arc(hx,hy,r+2.6,0,7);g.fillStyle='#f3d487';g.fill();g.lineWidth=1;g.strokeStyle='#7a5518';g.stroke();g.beginPath();g.arc(hx,hy,r,0,7);g.clip();g.drawImage(p,hx-r,hy-r,r*2,r*2);g.restore()}}}
 function strip(g,i,off,y,w,h,W){if(!ok(i))return;let x=-(((off%w)+w)%w);for(;x<W;x+=w)g.drawImage(i,x,y,w+.6,h)}
 function drawRace(cv,R,me,opp){
   const g=cv.getContext('2d'),W=cv.width/cv._r,H=cv.height/cv._r,G=H-86,cx=W*.27,off=R.x-cx,X=q=>q-off,I=k=>rimg(RS[k]),dt=Math.min(.05,Math.max(0,R.time-(R._t??R.time)));R._t=R.time;
