@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Doggo | חנות לכלבים</title>
+<meta name="description" content="Doggo: אוכל, חטיפים וציוד לכלבים עד הבית, עם נקודות, פרסים ומשחקים.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#13241c">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon.png">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Doggo">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:title" content="Doggo | חנות לכלבים">
+<meta property="og:description" content="Happy Dogs, Happy Life. אוכל, חטיפים וציוד לכלבים עד הבית.">
+<meta property="og:image" content="https://doggo-israel.netlify.app/icons/icon-1024.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="live.css">
+<link rel="stylesheet" href="premium.css" id="prem" media="not all">
+<script>function setLook(v){document.documentElement.dataset.look=v;document.getElementById('prem').media=v==='green'?'all':'not all'}let look0='green';try{look0=localStorage.getItem('doggo-look')||'green'}catch{}setLook(look0)</script>
+</head>
+<body>
+<div id="splash"><div class="spl"><img class="slg" src="premium/logo.webp" alt="DOGGO, Happy Dogs Happy Life" width="1152" height="1152"></div></div>
+<div id="app">
+<header id="top"></header>
+<main id="main"></main>
+</div>
+<nav id="nav"></nav>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="bg-engine.js"></script>
+<script src="art.js"></script>
+<script src="race.js"></script>
+<script src="logo.js"></script>
+<script src="data.js"></script>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+<script src="premium.js"></script>
+<script src="cards-ui.js"></script>
+<script src="live.js"></script>
+<script src="admin.js"></script>
+<script>start()</script>
+</body>
+</html>
